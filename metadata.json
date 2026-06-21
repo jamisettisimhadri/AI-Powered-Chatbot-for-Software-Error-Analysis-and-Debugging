@@ -1,0 +1,5 @@
+{
+  "name": "DebugBot AI",
+  "description": "An AI-powered chatbot for software error analysis and debugging assistance.",
+  "requestFramePermissions": []
+}
